@@ -1,0 +1,11 @@
+duration,protocol,packet_count,bytes,label
+10,TCP,120,5000,Normal
+20,UDP,300,12000,Normal
+5,TCP,80,3000,Normal
+100,TCP,5000,90000,Attack
+150,UDP,7000,150000,Attack
+200,TCP,9000,200000,Attack
+15,UDP,200,8000,Normal
+180,TCP,8500,180000,Attack
+8,TCP,100,4000,Normal
+120,UDP,6000,130000,Attack
